@@ -1,0 +1,1 @@
+echo "testy projektu: ok"
