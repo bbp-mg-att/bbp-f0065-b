@@ -1,0 +1,12 @@
+name: testy
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  testy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh ./testy.sh
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
